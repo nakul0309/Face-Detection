@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+env/
+*/venv/
+*/env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Downloaded/generated files at runtime (models, sample images, cascade files)
+*.xml
+sample_image.jpg
+sample_face.jpg
+test_cascade.xml
+webcam_photo.jpg
+model/*.pkl
+model/confusion_matrix.png
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional — remove this line if you want to share workspace settings)
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
